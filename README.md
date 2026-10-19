@@ -2,6 +2,7 @@ Full-stack developer with more than 20 years of experience, backend, frontend, s
 
 - LinkedIn: [https://www.linkedin.com/in/artemyarulin/](https://www.linkedin.com/in/artemyarulin/)
 - Email: artem.yarulin@kapteko.com
+- Blog: <https://kapteko.com>
 - Timezone: Eastern European Standard Time (GMT+2)
 - Location: Finland, Helsinki
 
